@@ -1,0 +1,5 @@
+.env
+.venv/
+__pycache__/
+sessao_ml.json
+enviados.json
